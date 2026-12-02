@@ -1,0 +1,145 @@
+ROBOTSIM MAIN MENU CHOICES:                      /*
+                                                 /*
+WORKCELL - Loads and Displays workcells.         /*
+           Loads and executes programs.          /*
+PROGRAM -  Creates, modifies and stores          /*
+           programs and taught points.           /*
+DESIGN -   Designs objects, links,               /*
+           grippers, robots and workcells.       /*
+OPTIONS -  Sets program parameters such as       /*
+           sound and menu colors.                /*
+HELP    -  Explains all ROBOTSIM commands.       /*
+EXIT    -  Exits ROBOTSIM                        /*
+WORKCELL COMMANDS:                               /*
+                                                 /*
+LOAD    -  Loads a workcell file                 /*
+RESET   -  Resets the workcell                   /*
+TEACH   -  Teaches a point                       /*
+SAVE    -  Saves taught points in                /*
+           a program file                        /*
+HARDHOME-  Returns all joints to the             /*
+           home position                         /*
+AXES    -  Toggles the joint axes                /*
+LOAD    -  Loads a robot program                 /*
+RUN     -  Executes a robot program              /*
+WORKCELL COMMANDS (CONTINUED):                   /*
+                                                 /*
+STOP    -  Stops execution of a program          /*
+WINDOW  -  X shifts image left or right          /*
+           Y shifts image up or down             /*
+           Z zooms image in or out               /*
+           Toggles with VIEWPOINT                /*
+VIEWPOINT- Rotates image about X Y or Z          /*
+MOTOR INC- Sets the joint motion speed           /*
+A to Z   - Moves joint letter by motor inc       /*
+INPUTS   - Toggles inputs                        /*
+OUTPUTS  - Toggles outputs                       /*
+PROGRAM COMMANDS:                                /*
+                                                 /*
+LOAD     - Loads a program file                  /*
+SAVE     - Saves a program file                  /*
+EDIT     - Toggles between program commands      /*
+           and taught points                     /*
+APPEND   - Adds a line to end of file            /*
+MARK     - Marks lines for editing               /*
+COPY     - Copies marked lines                   /*
+MOVE     - Moves marked lines                    /*
+INSERT   - Inserts new lines where marked        /*
+DELETE   - Deletes marked lines                  /*
+PROGRAM COMMANDS (CONTINUED):                    /*
+                                                 /*
+PAGE UP  - Displays previous page of lines       /*
+PAGE DOWN- Displays next page of lines           /*
+PAGE LEFT- Displays left 8 encoder values        /*
+PAGE RIGHT-Displays right 8 encoder values       /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+DESIGN COMMANDS (ALL):                           /*
+      Left mouse button increases                /*
+      Right mouse button decreases               /*
+                                                 /*
+BORDER  -  Changes all screen borders            /*
+INC     -  Sets increment of border change       /*
+LEFT    -  Changes left screen border            /*
+RIGHT   -  Changes right screen border           /*
+TOP     -  Changes top screen border             /*
+BOTTOM  -  Changes bottom screen borde           /*
+Z POS   -  Changes Z position                    /*
+Z INC   -  Sets increment of Z change            /*
+DESIGN COMANDS (ALL - CONTINUED):                /*
+                                                 /*
+ROTATE  -  Rotates about X Y or Z axis           /*
+AXES    -  Toggles coordinate axes               /*
+CLEAR   -  Erases screen and resets border       /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+                                                 /*
+DESIGN COMMANDS (OBJECT AND LINK):               /*
+                                                 /*
+LOAD    -  Loads an object or link file          /*
+SAVE    -  Saves an object or link file          /*
+GET     -  Adds a file to the workspace          /*
+MARK    -  Marks part of an object               /*
+COLOR   -  Selects drawing color                 /*
+REMOVE  -  Deletes marked lines of object        /*
+COPY    -  Copies marked lines of object         /*
+MOVE    -  Moves marked lines of object          /*
+EDIT    -  Numerically edits lines               /*
+BOX     -  Creates a rectangular solid           /*
+DESIGN COMMANDS (GRIPPER):                       /*
+                                                 /*
+LOAD    -  Loads a gripper file                  /*
+SAVE    -  Saves a gripper file                  /*
+INFO    -  Inputs gripper information            /*
+LINK    -  Loads a gripper link                  /*
+MARK    -  Marks a gripper link for editing      /*
+REPLACE -  Replaces a marked gripper link        /*
+MOVE    -  Moves a marked gripper link           /*
+REMOVE  -  Removes a marked gripper link         /*
+                                                 /*
+                                                 /*
+DESIGN COMMANDS (ROBOT):                         /*
+LOAD    -  Loads a robot file                    /*
+SAVE    -  Saves a robot file                    /*
+JOINT   -  Inputs all joint information          /*
+LINK    -  Loads a link file                     /*
+GRIPPER -  Loads a gripper file                  /*
+TABLE   -  Displays kinematic parameters         /*
+MATRIX  -  Displays transformation matrix        /*
+MARK    -  Marks a link for editing              /*
+MOVE    -  Moves a marked link                   /*
+REMOVE  -  Removes a marked link                 /*
+REPLACE  - Replaces a marked link                /*
+DESIGN COMMANDS (WORKCELL):                      /*
+                                                 /*
+LOAD    -  Loads a workcell                      /*
+SAVE    -  Saves a workcell                      /*
+ROBOT   -  Places a robot                        /*
+OBJECT  -  Places an object                      /*
+MARK    -  Marks an object or robot              /*
+REPLACE -  Replaces marked object or robot       /*
+MOVE    -  Moves marked robot or object          /*
+REMOVE  -  Removes marked robot or object        /*
+                                                 /*
+                                                 /*
+OPTIONS COMMANDS:                                /*
+SOUND   -  Toggles all sound                     /*
+COLORS  -  Selects menu backgound colors         /*
+MOUSE   -  Selects mouse sensitivity             /*
+RATE    -  Selects joint animation rate          /*
+SERIAL  -  Toggles serial communication          /*
+PORT    -  Selects serial COM port               /*
+DIR     -  Selects current directory             /*
+SAVE    -  Saves options                         /*
+                                                 /*
+                                                 /*
+                                                 /*
+

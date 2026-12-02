@@ -1,0 +1,7 @@
+# Local development outputs
+*.OBJ
+*.obj
+*.MAP
+*.map
+.DS_Store
+Thumbs.db

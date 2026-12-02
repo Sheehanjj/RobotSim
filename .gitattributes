@@ -1,0 +1,5 @@
+# Preserve historical file bytes, including DOS CRLF and binary assets.
+classic/** -text
+src/** -text
+archive-variants/** -text
+*.md text eol=lf
